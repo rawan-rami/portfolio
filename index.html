@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dashbord </title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">لوحة التحكم</div>
+        <button id="addUserBtn" class="add-user">إضافة مستخدم</button>
+    </header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">الإعدادات</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <section class="cards-container">
+                <div class="card">
+                    <h3> عدد المستخدمين</h3>
+                    <p>3000</p>
+                </div>
+                <div class="card">
+                    <h3> صافي المبيعات</h3>
+                    <p>45000$</p>
+                </div>
+                <div class="card">
+                    <h3> الطلبات الجديدة</h3>
+                    <p>300 طلب</p>
+                </div>
+            </section>
+
+            <section class="table-section">
+                <h2>جدول المستخدمين</h2>
+                <table class="user-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>اسم المستخدم</th>
+                            <th>كلمة المرور</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>رقم الجوال</th>
+                           
+
+                        </tr>
+                    </thead>
+                    <tbody id="userTableBody">
+                        <tr>
+                            <td>1</td>
+                            <td>تالا محمد </td>
+                            <td>444444</td>
+                            <td>tala@example.com</td>
+                            <td>0593857353</td>
+
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td> سارة محمود</td>
+                            <td>555555</td>
+                            <td>sara@example.com</td>
+                            <td>0593967352</td>
+
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>خالد وليد</td>
+                            <td>888888</td>
+                            <td>khalid@example.com</td>
+                            <td>0594321956</td>
+
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>ريما سعيد</td>
+                            <td>333333</td>
+                            <td>reema@example.com</td>
+                            <td>0596564293</td>
+
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>يارا ياسين</td>
+                            <td>111111</td>
+                            <td>yara@example.com</td>
+                            <td>0592320464</td>
+
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="addUserModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>إضافة مستخدم جديد</h2>
+            <div class="modal-body">
+                <label for="userNameInput">اسم المستخدم:</label>
+                <input type="text" id="userNameInput" placeholder="أدخل اسم المستخدم">
+            </div>
+            <div class="modal-footer">
+                <button id="saveUserBtn" class="save-btn">حفظ</button>
+                <button class="close-btn cancel-btn">إلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
